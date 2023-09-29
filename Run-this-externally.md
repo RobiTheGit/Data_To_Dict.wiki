@@ -1,0 +1,25 @@
+# Intro
+
+With the way the code works, you need to call this function from inside the file you have this imported in, this prevents us from having to make someone stop the program when they don't want it to run
+
+# How to do this
+
+In your code, firstly you need to import the script with:
+
+```
+import Data2Dict
+```
+
+Then, to run the code, use:
+
+```
+Data2Dict.MakeDict(File, sep1, sep2)
+```
+
+Where `File` is either already opened, or used as `open("FILENAME", 'r')`
+
+`sep1` is the separator for person data and `sep2` is the separator for different people, if used with the example, `data.txt`, `sep1` should be `"|"` and `sep2` should be `"\n"`
+
+Look at [Import.py](https://github.com/RobiTheGit/Data_To_Dict/blob/main/Import.py) for the example code
+
+And you should be good to go
