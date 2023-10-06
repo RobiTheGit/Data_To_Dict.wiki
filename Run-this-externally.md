@@ -25,7 +25,7 @@ open("FILENAME", 'r')
 
 When it finishes, it returns a variable, `Dict` in the main script, to call it, use 
 ```
-Data2Dict.Output
+Data2Dict.Dict
 ```
 
 Look at [Import.py](https://github.com/RobiTheGit/Data_To_Dict/blob/main/Import.py) for the example code
